@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hero Section</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar-container">
+        <div class="logo">
+            <img src="img/logo.png" alt="">
+        </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+    </nav>
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+        <i class="fas fa-search"></i>
+    </div>
+    </div>
+  </header>
+
+  <section class="hero">
+  <div class="overlay"></div>
+
+  <div class="container hero-container">
+
+    <!-- LEFT CONTENT -->
+    <div class="hero-content">
+      <h1>Build Something Amazing</h1>
+      <p>I create modern, user-friendly digital experiences that help your business grow.</p>
+
+      <div class="buttons">
+        <a href="#" class="btn primary">Get Started</a>
+        <a href="#" class="btn secondary">View Work</a>
+      </div>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="hero-form">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+<section class="services">
+  <div class="container">
+    <h2 class="section-title">My Services</h2>
+    <p class="section-subtitle">
+      I help businesses grow with modern design, powerful websites, and targeted advertising.
+    </p>
+
+    <div class="services-grid">
+      
+      <!-- Web Development -->
+      <div class="service-card">
+        <div class="icon">💻</div>
+        <h3>Web Development</h3>
+        <p>
+          I build fast, responsive, and user-friendly websites tailored to your business needs.
+        </p>
+        <ul>
+          <li>Responsive Design</li>
+          <li>SEO Friendly</li>
+          <li>Fast Loading</li>
+        </ul>
+      </div>
+
+      <!-- Graphic Design -->
+      <div class="service-card">
+        <div class="icon">🎨</div>
+        <h3>Graphic Design</h3>
+        <p>
+          Creative and professional designs that make your brand stand out visually.
+        </p>
+        <ul>
+          <li>Logo & Branding</li>
+          <li>Social Media Design</li>
+          <li>Marketing Materials</li>
+        </ul>
+      </div>
+
+      <!-- Google Ads -->
+      <div class="service-card">
+        <div class="icon">📈</div>
+        <h3>Google Ads</h3>
+        <p>
+          Targeted ad campaigns that bring real results and maximize your ROI.
+        </p>
+        <ul>
+          <li>Campaign Setup</li>
+          <li>Keyword Research</li>
+          <li>Optimization</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="services-btn">
+      <a href="#" class="btn-primary">Get Started</a>
+    </div>
+  </div>
+</section>
+<section class="why">
+  <div class="container">
+    <h2 class="section-title">Why Choose Me</h2>
+    <p class="section-subtitle">
+      I deliver high-quality digital solutions that help your business grow faster and smarter.
+    </p>
+
+    <div class="why-grid">
+
+      <div class="why-card">
+        <div class="icon">⚡</div>
+        <h3>Fast & Reliable</h3>
+        <p>Optimized for speed and smooth performance across all devices.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">🎯</div>
+        <h3>Results-Driven</h3>
+        <p>Focused on delivering real growth and measurable success.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">💬</div>
+        <h3>Easy Communication</h3>
+        <p>Clear and friendly communication throughout your project.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="icon">🚀</div>
+        <h3>Modern Solutions</h3>
+        <p>Using the latest tools and trends to keep you ahead.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="portfolio">
+  <div class="container">
+    <h2 class="section-title">My Work</h2>
+    <p class="section-subtitle">A selection of my recent projects</p>
+
+    <!-- Filters -->
+    <div class="filter-buttons">
+      <button onclick="filterSelection('all')">All</button>
+      <button onclick="filterSelection('web')">Web</button>
+      <button onclick="filterSelection('design')">Design</button>
+      <button onclick="filterSelection('ads')">Ads</button>
+    </div>
+
+    <!-- Projects -->
+    <div class="portfolio-grid">
+
+      <div class="portfolio-item web">
+        <img src="img/web.jpg" />
+        <div class="overlay">Website Project</div>
+      </div>
+
+      <div class="portfolio-item design">
+        <img src="img/graphics.jpg" />
+        <div class="overlay">Logo Design</div>
+      </div>
+
+      <div class="portfolio-item ads">
+        <img src="img/ads.jpg" />
+        <div class="overlay">Ad Campaign</div>
+      </div>
+      <div class="portfolio-item web">
+        <img src="img/web.jpg" />
+        <div class="overlay">Website Project</div>
+      </div>
+      <div class="portfolio-item design">
+        <img src="img/graphics.jpg" />
+        <div class="overlay">Logo Design</div>
+      </div>
+        <div class="portfolio-item ads">
+        <img src="img/ads.jpg" />
+        <div class="overlay">Ad Campaign</div>
+      </div>
+    <div class="portfolio-item web">
+        <img src="img/web.jpg" />
+        <div class="overlay">Website Project</div>
+    </div>
+       <div class="portfolio-item ads">
+        <img src="img/ads.jpg" />
+        <div class="overlay">Ad Campaign</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="testimonials">
+  <div class="container">
+    <h2 class="section-title">What Clients Say</h2>
+    <p class="section-subtitle">Real feedback from people I’ve worked with</p>
+
+    <div class="testimonial-grid">
+
+      <div class="testimonial-card">
+        <p>
+          "Amazing work! The website looks fantastic and performs perfectly. Highly recommended!"
+        </p>
+        <h4>— John Smith</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>
+          "Professional and easy to work with. My ads are finally bringing real results!"
+        </p>
+        <h4>— Sarah Lee</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>
+          "Great design skills! My brand looks so much better now."
+        </p>
+        <h4>— David Kumar</h4>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="cta">
+  <div class="container">
+    <h2>Let’s Build Something Great Together</h2>
+    <p>
+      Ready to take your business to the next level? Let’s make it happen.
+    </p>
+    <a href="#" class="cta-btn">Contact Me</a>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer-grid">
+
+    <!-- About -->
+    <div class="footer-col">
+      <h3>Rony</h3>
+      <p>
+        I create modern websites, creative designs, and high-performing ad campaigns
+        to help your business grow.
+      </p>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li>Web Development</li>
+        <li>Graphic Design</li>
+        <li>Google Ads</li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>Email: your@email.com</p>
+      <p>Phone: +123 456 7890</p>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 Rony. All rights reserved.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
